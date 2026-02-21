@@ -1,0 +1,36 @@
+# -----------------------------
+# EC2 & IAM related variables
+# -----------------------------
+ami_id                 = ""
+instance_type          = "t3.micro"
+subnet_id              = "subnet-0123456789abcdef0"
+vpc_id                 = ""
+key_name               = "my-ssh-key"
+sg_id                  = "sg-0123456789abcdef0"
+role_name              = "my-ec2-role"
+instance_profile_name  = "my-ec2-profile"
+instance_name          = "my-ec2-name"
+
+# -----------------------------
+# MySQL related variables
+# -----------------------------
+mysql_root_pass    = "FeAdmin@123"
+mysql_pluto_ops_pass   = "PlutoOps@123"
+mysql_db_name          = "pluto"
+
+
+# -----------------------------
+# MongoDB related variables
+# -----------------------------
+mongo_root_pass        = "FeAdminMongo@123"
+mongo_db1_pass         = "PlutoMongo@123"
+mongo_db2_pass         = "SurveyMongo@123"
+
+
+# -----------------------------
+# External EBS related variables
+# -----------------------------
+volume_id              = ""
+ebs_volume_size        = 100
+ebs_volume_type        = "gp3"
+ebs_encrypted          = true

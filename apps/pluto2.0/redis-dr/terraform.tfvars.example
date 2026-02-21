@@ -1,0 +1,28 @@
+# -----------------------------
+# EC2 & IAM related variables
+# -----------------------------
+ami_id                 = ""
+instance_type          = "t3.micro"
+subnet_id              = "subnet-0123456789abcdef0"
+vpc_id                 = ""
+key_name               = "my-ssh-key"
+sg_id                  = "sg-0123456789abcdef0"
+role_name              = "my-ec2-role"
+instance_profile_name  = "my-ec2-profile"
+instance_name          = "my-ec2-name"
+
+
+# -----------------------------
+# Redis related variables
+# -----------------------------
+redis_queue_pass        = "dasjkasdud"
+redis_cache_pass      = "e823987hqd7"
+
+
+# -----------------------------
+# External EBS related variables
+# -----------------------------
+volume_id              = ""
+ebs_volume_size        = 100
+ebs_volume_type        = "gp3"
+ebs_encrypted          = true
